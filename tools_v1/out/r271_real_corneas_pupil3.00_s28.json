@@ -1,0 +1,94 @@
+{
+ "contract": "R271_real_cornea_legacy_vs_v1",
+ "pupil_mm": 3,
+ "step_D": 0.75,
+ "summary": {
+  "dCyl": {
+   "n": 3,
+   "mean": -0.029,
+   "min": -0.168,
+   "med": -0.118,
+   "max": 0.2
+  },
+  "dAxis": {
+   "n": 3,
+   "mean": 0.347,
+   "min": 0.1,
+   "med": 0.23,
+   "max": 0.71
+  },
+  "residualLegacy": {
+   "n": 3,
+   "mean": 0.179,
+   "min": 0.097,
+   "med": 0.163,
+   "max": 0.276
+  },
+  "residualV1": {
+   "n": 3,
+   "mean": 0.039,
+   "min": 0.011,
+   "med": 0.024,
+   "max": 0.081
+  },
+  "v1Better": 3,
+  "stepChanges": 1,
+  "n": 3
+ },
+ "rows": [
+  {
+   "id": "pen26_camara_os_2025",
+   "label": "HOA OS",
+   "side": "OS",
+   "ELP_mm": 2.84,
+   "cornealCyl_D": 8.281,
+   "cornealAxis_deg": 149.9,
+   "legacy_cyl_D": 10.05,
+   "legacy_axis_deg": 59.8,
+   "v1_cyl_D": 10.25,
+   "v1_axis_deg": 59.1,
+   "dCyl_D": 0.2,
+   "dAxis_deg": 0.71,
+   "residual_legacy_D": 0.276,
+   "residual_v1_D": 0.081,
+   "dCommercialSteps": 1,
+   "beamShrinkage_pct": 7.1
+  },
+  {
+   "id": "pen26_shimon_od_2022",
+   "label": "Post-LASIK OD",
+   "side": "OD",
+   "ELP_mm": 3.47,
+   "cornealCyl_D": 2.426,
+   "cornealAxis_deg": 146.9,
+   "legacy_cyl_D": 3.075,
+   "legacy_axis_deg": 56.9,
+   "v1_cyl_D": 2.957,
+   "v1_axis_deg": 57,
+   "dCyl_D": -0.118,
+   "dAxis_deg": 0.1,
+   "residual_legacy_D": 0.097,
+   "residual_v1_D": 0.024,
+   "dCommercialSteps": 0,
+   "beamShrinkage_pct": 6.8
+  },
+  {
+   "id": "pen26_shimon_od_2023",
+   "label": "Shimon Preop OD (2023)",
+   "side": "OD",
+   "ELP_mm": 3.47,
+   "cornealCyl_D": 3.16,
+   "cornealAxis_deg": 33.3,
+   "legacy_cyl_D": 4.023,
+   "legacy_axis_deg": 123.2,
+   "v1_cyl_D": 3.855,
+   "v1_axis_deg": 123,
+   "dCyl_D": -0.168,
+   "dAxis_deg": 0.23,
+   "residual_legacy_D": 0.163,
+   "residual_v1_D": 0.011,
+   "dCommercialSteps": 0,
+   "beamShrinkage_pct": 7.9
+  }
+ ]
+}

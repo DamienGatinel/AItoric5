@@ -1,0 +1,58 @@
+{
+  "contract": "R448_symmetric_full_PSF_MTF_Asphina_zero_pose",
+  "summary": {
+    "n": 1,
+    "pupil_mm": 3.5,
+    "gridN": 128,
+    "median_abs_delta_cyl_D": 3.84,
+    "p95_abs_delta_cyl_D": 3.84,
+    "max_abs_delta_cyl_D": 3.84,
+    "median_axis_delta_deg": 84.11,
+    "p95_axis_delta_deg": 84.11,
+    "max_axis_delta_deg": 84.11,
+    "mean_delta_physical_MTFa": 0.00019189076349635827,
+    "median_delta_physical_MTFa": 0.00019189076349635827,
+    "bundle_metric_not_worse_n": 1,
+    "commercial_step_changes": 1,
+    "gates": {
+      "n_at_least_25": false,
+      "median_abs_cyl_le_0_15": false,
+      "p95_abs_cyl_le_0_50": false,
+      "median_axis_le_2": false,
+      "p95_axis_le_10": false,
+      "no_physical_MTFa_regression": true,
+      "commercial_step_change_le_10pct": false
+    },
+    "pass": false
+  },
+  "rows": [
+    {
+      "id": "demo_normal5",
+      "label": "Normal 5",
+      "side": "OD",
+      "ELP_mm": 4.62,
+      "corneal_cyl_D": 3.561977802183371,
+      "corneal_axis_deg": 88.12564848255352,
+      "bundle_field_cyl_D": 5.136303875519068,
+      "bundle_field_axis_deg": 88.35917159896348,
+      "base_cyl_D": 0.0013221022809255755,
+      "legacy_cyl_D": 4.76,
+      "legacy_axis_deg": 86.11,
+      "bundle_cyl_D": 8.6,
+      "bundle_axis_deg": 2,
+      "delta_cyl_D": 3.84,
+      "delta_axis_deg": 84.11,
+      "axis_clinically_relevant": true,
+      "legacy_physical_MTFa": 0.009108000020390675,
+      "bundle_physical_MTFa": 0.009299890783887033,
+      "z2_candidate_physical_MTFa": 0.008350617678942041,
+      "legacy_residual_z2_D": 0.5394931482704711,
+      "bundle_residual_z2_D": 13.709026867984598,
+      "z2_candidate_residual_z2_D": 0.0013221022808916475,
+      "delta_physical_MTFa": 0.00019189076349635827,
+      "commercial_step_changed": true,
+      "beam_shrinkage_pct": 12.113849510000152,
+      "elapsed_s": 9.387
+    }
+  ]
+}

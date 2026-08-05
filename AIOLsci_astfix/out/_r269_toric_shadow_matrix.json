@@ -1,0 +1,236 @@
+{
+ "contract": "R269_toric_optimizer_shadow_matrix",
+ "full": false,
+ "thresholds": {
+  "cyl_D": 0.05,
+  "axis_deg": 1,
+  "residual_D": 0.05,
+  "mirrorCyl_D": 0.02,
+  "mirrorAxis_deg": 1
+ },
+ "cases": 28,
+ "checks": 130,
+ "failures": 0,
+ "rows": [
+  {
+   "cornea": "7.6/8",
+   "theta": 0,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 3.3943,
+   "bestCyl": 3.396,
+   "refAxis": 0,
+   "bestAxis": 90,
+   "residualCyl_D": 0.0018
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 0,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 3.42,
+   "bestCyl": 3.424,
+   "refAxis": 180,
+   "bestAxis": 90,
+   "residualCyl_D": 0.0024
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 30,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 3.3944,
+   "bestCyl": 3.396,
+   "refAxis": 30,
+   "bestAxis": 120,
+   "residualCyl_D": 0.0015
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 30,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 3.4202,
+   "bestCyl": 3.424,
+   "refAxis": 30,
+   "bestAxis": 120,
+   "residualCyl_D": 0.0028
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 70,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 3.3944,
+   "bestCyl": 3.396,
+   "refAxis": 70,
+   "bestAxis": 160,
+   "residualCyl_D": 0.0019
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 70,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 3.4201,
+   "bestCyl": 3.424,
+   "refAxis": 70,
+   "bestAxis": 160,
+   "residualCyl_D": 0.0026
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 120,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 3.3944,
+   "bestCyl": 3.396,
+   "refAxis": 120,
+   "bestAxis": 30,
+   "residualCyl_D": 0.0015
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 120,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 3.4202,
+   "bestCyl": 3.424,
+   "refAxis": 120,
+   "bestAxis": 30,
+   "residualCyl_D": 0.0028
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 170,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 3.3943,
+   "bestCyl": 3.396,
+   "refAxis": 170,
+   "bestAxis": 80,
+   "residualCyl_D": 0.0017
+  },
+  {
+   "cornea": "7.6/8",
+   "theta": 170,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 3.42,
+   "bestCyl": 3.424,
+   "refAxis": 170,
+   "bestAxis": 80,
+   "residualCyl_D": 0.0022
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 0,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 6.8077,
+   "bestCyl": 6.812,
+   "refAxis": 0,
+   "bestAxis": 90,
+   "residualCyl_D": 0.0035
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 0,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 6.8596,
+   "bestCyl": 6.869,
+   "refAxis": 180,
+   "bestAxis": 90,
+   "residualCyl_D": 0.0071
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 30,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 6.8081,
+   "bestCyl": 6.812,
+   "refAxis": 30,
+   "bestAxis": 120,
+   "residualCyl_D": 0.0034
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 30,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 6.8601,
+   "bestCyl": 6.869,
+   "refAxis": 30,
+   "bestAxis": 120,
+   "residualCyl_D": 0.0062
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 70,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 6.8079,
+   "bestCyl": 6.812,
+   "refAxis": 70,
+   "bestAxis": 160,
+   "residualCyl_D": 0.0034
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 70,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 6.8599,
+   "bestCyl": 6.869,
+   "refAxis": 70,
+   "bestAxis": 160,
+   "residualCyl_D": 0.0074
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 120,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 6.8081,
+   "bestCyl": 6.812,
+   "refAxis": 120,
+   "bestAxis": 30,
+   "residualCyl_D": 0.0034
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 120,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 6.8601,
+   "bestCyl": 6.869,
+   "refAxis": 120,
+   "bestAxis": 30,
+   "residualCyl_D": 0.0062
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 170,
+   "ELP": 4.5,
+   "pupil": 3,
+   "refCyl": 6.8078,
+   "bestCyl": 6.813,
+   "refAxis": 170,
+   "bestAxis": 80,
+   "residualCyl_D": 0.0044
+  },
+  {
+   "cornea": "7.4/8.2",
+   "theta": 170,
+   "ELP": 4.5,
+   "pupil": 4.5,
+   "refCyl": 6.8597,
+   "bestCyl": 6.869,
+   "refAxis": 170,
+   "bestAxis": 80,
+   "residualCyl_D": 0.0075
+  }
+ ]
+}

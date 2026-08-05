@@ -1,0 +1,182 @@
+{
+  "_doc": "Configuration for tools/import_pentacam_demo.js — see tools/README_import_pentacam.md.",
+  "_doc_2": "Each cornea entry produces ONE card in the AIOLSci 'Pentacam example eyes' grid. The 4 source CSVs (ELE, ELE_BFS_8mm, CUR, PAC) are gzip+base64-encoded and embedded into src/data/exampleEyesData.js. SimK (K1, K2, axes) is computed at import time and stored on the entry under .simK so the Toric Optimizer can display it without re-parsing.",
+  "_doc_3": "Entries already present in EXAMPLE_EYES_DATA (matched by .id) are skipped; the script never touches existing entries.",
+  "defaultSourceDir": "/Users/damiengatinel/Documents/EXPORT_8_MAI_26",
+  "_doc_sourceDir": "Host path. The script auto-translates to the sandbox mount path /sessions/.../mnt/<basename>/ when run inside Cowork.",
+  "corneas": [
+    {
+      "id": "pen26_joyaux_od_2026",
+      "l": "KC OD",
+      "eye": "OD",
+      "date": "31032026",
+      "patient": "KC OD",
+      "base": "JOYAUX_JOACHIM_OD_31032026_103306"
+    },
+    {
+      "id": "pen26_joyaux_os_2026",
+      "l": "FFKC OS",
+      "eye": "OS",
+      "date": "31032026",
+      "patient": "FFKC OS",
+      "base": "JOYAUX_JOACHIM_OS_31032026_103343"
+    },
+    {
+      "id": "pen26_bourges_od_2025",
+      "l": "Normal OD",
+      "eye": "OD",
+      "date": "24062025",
+      "patient": "Normal OD",
+      "base": "BOURGES_LUCIE_OD_24062025_093440"
+    },
+    {
+      "id": "pen26_bourges_os_2025",
+      "l": "Normal OS",
+      "eye": "OS",
+      "date": "24062025",
+      "patient": "Normal OS",
+      "base": "BOURGES_LUCIE_OS_24062025_093537"
+    },
+    {
+      "id": "pen26_camacho_od_2025",
+      "l": "KC OD",
+      "eye": "OD",
+      "date": "02122025",
+      "patient": "KC OD",
+      "base": "CAMACHO_ANNA_OD_02122025_122730"
+    },
+    {
+      "id": "pen26_camacho_os_2025",
+      "l": "FFKC OS",
+      "eye": "OS",
+      "date": "02122025",
+      "patient": "FFKC OS",
+      "base": "CAMACHO_ANNA_OS_02122025_122824"
+    },
+    {
+      "id": "pen26_rahmoune_od_2026",
+      "l": "KC OD",
+      "eye": "OD",
+      "date": "06012026",
+      "patient": "KC OD",
+      "base": "RAHMOUNE_IMAD_OD_06012026_113135"
+    },
+    {
+      "id": "pen26_rahmoune_os_2026",
+      "l": "Astig OS",
+      "eye": "OS",
+      "date": "06012026",
+      "patient": "Astig OS",
+      "base": "RAHMOUNE_IMAD_OS_06012026_113236"
+    },
+    {
+      "id": "pen26_zanarelli_od_2024",
+      "l": "KC OD",
+      "eye": "OD",
+      "date": "27022024",
+      "patient": "KC OD",
+      "base": "ZANARELLI_OLIVIER_OD_27022024_083432"
+    },
+    {
+      "id": "pen26_zanarelli_os_2024",
+      "l": "KCS OS",
+      "eye": "OS",
+      "date": "27022024",
+      "patient": "KCS OS",
+      "base": "ZANARELLI_OLIVIER_OS_27022024_083525"
+    },
+    {
+      "id": "pen26_tordjman_od_2025",
+      "l": "post LASIK OD",
+      "eye": "OD",
+      "date": "15072025",
+      "patient": "post LASIK OD",
+      "base": "TORDJMAN_RUDY_OD_15072025_153524"
+    },
+    {
+      "id": "pen26_tordjman_os_2025",
+      "l": "post LASIK OS",
+      "eye": "OS",
+      "date": "15072025",
+      "patient": "post LASIK OS",
+      "base": "TORDJMAN_RUDY_OS_15072025_153552"
+    },
+    {
+      "id": "pen26_renghen_od_2024",
+      "l": "Normal OD",
+      "eye": "OD",
+      "date": "10122024",
+      "patient": "Normal OD",
+      "base": "RENGHEN_KRISHANE_OD_10122024_092843"
+    },
+    {
+      "id": "pen26_renghen_os_2024",
+      "l": "KC OS",
+      "eye": "OS",
+      "date": "10122024",
+      "patient": "KC OS",
+      "base": "RENGHEN_KRISHANE_OS_10122024_093028"
+    },
+    {
+      "id": "pen26_tamasoschi_od_2025",
+      "l": "FFKC OD",
+      "eye": "OD",
+      "date": "04032025",
+      "patient": "FFKC OD",
+      "base": "TAMASOSCHI_ALEXANDRU_OD_04032025_112329"
+    },
+    {
+      "id": "pen26_tamasoschi_os_2025",
+      "l": "KC OS",
+      "eye": "OS",
+      "date": "04032025",
+      "patient": "KC OS",
+      "base": "TAMASOSCHI_ALEXANDRU_OS_04032025_112421"
+    },
+    {
+      "id": "pen26_bianco_od_2026",
+      "l": "Normal OD",
+      "eye": "OD",
+      "date": "20032026",
+      "patient": "Normal OD",
+      "base": "BIANCO_YOLE DEBORAH_OD_20032026_153040",
+      "sourceDir": "/Users/damiengatinel/Documents/EXPORT RAW ELEVATION PENTACAM/EXPORT PENTACAM MARCH 2026"
+    },
+    {
+      "id": "pen26_bianco_os_2026",
+      "l": "Normal OS",
+      "eye": "OS",
+      "date": "20032026",
+      "patient": "Normal OS",
+      "base": "BIANCO_YOLE DEBORAH_OS_20032026_153118",
+      "sourceDir": "/Users/damiengatinel/Documents/EXPORT RAW ELEVATION PENTACAM/EXPORT PENTACAM MARCH 2026"
+    },
+    {
+      "id": "pen26_camara_od_2025",
+      "l": "astig OD",
+      "eye": "OD",
+      "date": "16042025",
+      "patient": "astig OD",
+      "base": "CAMARA_FARING_OD_16042025_095835",
+      "sourceDir": "/Users/damiengatinel/Documents/EXPORT RAW ELEVATION PENTACAM/EXPORT PENTACAM MARCH 2026"
+    },
+    {
+      "id": "pen26_camara_os_2025",
+      "l": "HOA OS",
+      "eye": "OS",
+      "date": "16042025",
+      "patient": "HOA OS",
+      "base": "CAMARA_FARING_OS_16042025_100013",
+      "sourceDir": "/Users/damiengatinel/Documents/EXPORT RAW ELEVATION PENTACAM/EXPORT PENTACAM MARCH 2026"
+    },
+    {
+      "id": "pen26_cisse_os_2025",
+      "l": "HOA OS",
+      "eye": "OS",
+      "date": "09042025",
+      "patient": "HOA OS",
+      "base": "CISSE_YAKHYA_OS_09042025_135000",
+      "sourceDir": "/Users/damiengatinel/Documents/EXPORT RAW ELEVATION PENTACAM/EXPORT PENTACAM MARCH 2026"
+    }
+  ]
+}

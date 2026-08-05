@@ -1,0 +1,24 @@
+{
+ "contract": "R268_toric_optimizer_shadow_integration",
+ "opticalModelVersion": "iol_plane_raybundle_astig_carrier_legacy_sphere_v1",
+ "shadowContract": "iol_plane_raybundle_toric_shadow_v1_R268",
+ "legacyDigest": "{\"seed\":{\"cyl\":3.1106121648481966},\"best\":{\"cyl\":3.111,\"ax\":90},\"mag\":1.370601606637265,\"method\":\"OPD_first_defocus_removed_ELP_propagation_plus_paraxial_cornea_to_IOL_beam_magnification\"}",
+ "miniGrid": {
+  "spherical_best_cyl_D": 0,
+  "toric_7p6_8p0": {
+   "seed": 3.3959768235405012,
+   "best": 3.396,
+   "axis": 90,
+   "ELP_mm": 4.5
+  },
+  "toric_7p4_8p2": {
+   "best": 6.812,
+   "axis": 90
+  },
+  "toric_7p6_8p0_ELP5p5": {
+   "best": 3.662
+  }
+ },
+ "checks": 25,
+ "failures": 0
+}
